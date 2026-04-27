@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-params-classify:perl-params-classify:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "perl",
+      "perl(Devel::CallChecker) >= 0.003",
+      "perl(ExtUtils::CBuilder) >= 0.15",
+      "perl(ExtUtils::ParseXS) >= 3.30",
+      "perl(Module::Build)",
+      "perl(Test::More)",
+      "perl(Test::Pod)",
+      "perl(Test::Pod::Coverage)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Devel::CallChecker) >= 0.003",
+      "perl(Scalar::Util) >= 1.01",
+      "perl(XSLoader)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Params-Classify@0.015-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d813da39303b5b17758a4ef8875826c758b3a57b2849a936efd2a493d3d4bca5",
+  "metadata_format": 2,
+  "package_dir": "perl-Params-Classify",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Params-Classify.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Params-Classify-0.015.tar.gz",
+        "gost12": "46bee2d921c524ec64f9a0bd7d454456e12e06189f358f9ac8de146a9aff230a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Params-Classify-0.015.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Params/Params-Classify-0.015.tar.gz",
+        "sha256": "398ec15cd899fcd8bef3db9ea1748bf631f15f6c32be203e475b67df510a5914",
+        "size": 22061,
+        "token": "https://cpan.metacpan.org/modules/by-module/Params/Params-Classify-0.015.tar.gz",
+        "wanted": "Params-Classify-0.015.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.015-1",
+    "gost12": "b990f8fb54a7fc0a3449d53ee54af17c907d6123dcd342f9698f920820f93686",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Params-Classify",
+    "preprocessed_sha256": "5971aaeee452d42786a9fb23730cb7e47904d9426a7b317f0e009eb04e9ed230",
+    "release": "1",
+    "sha256": "df1658b748c45cd5a70d9fa2370491951c9490e7052f9f021708052d158f1638",
+    "summary": "Argument type classification",
+    "url": "https://metacpan.org/release/Params-Classify",
+    "version": "0.015"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

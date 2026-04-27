@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Params-Classify-0.015.tar.gz",
+      "gost12": "46bee2d921c524ec64f9a0bd7d454456e12e06189f358f9ac8de146a9aff230a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Params-Classify-0.015.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Params/Params-Classify-0.015.tar.gz",
+      "sha256": "398ec15cd899fcd8bef3db9ea1748bf631f15f6c32be203e475b67df510a5914",
+      "size": 22061,
+      "token": "https://cpan.metacpan.org/modules/by-module/Params/Params-Classify-0.015.tar.gz",
+      "wanted": "Params-Classify-0.015.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Params-Classify",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.015-1",
+    "name": "perl-Params-Classify",
+    "release": "1",
+    "version": "0.015"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Params-Classify.spec",
+    "gost12": "b990f8fb54a7fc0a3449d53ee54af17c907d6123dcd342f9698f920820f93686",
+    "preprocessed_sha256": "5971aaeee452d42786a9fb23730cb7e47904d9426a7b317f0e009eb04e9ed230",
+    "sha256": "df1658b748c45cd5a70d9fa2370491951c9490e7052f9f021708052d158f1638"
+  }
+}

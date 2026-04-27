@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Params-Classify"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Params-Classify",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Params-Classify"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.015-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "df1658b748c45cd5a70d9fa2370491951c9490e7052f9f021708052d158f1638"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d813da39303b5b17758a4ef8875826c758b3a57b2849a936efd2a493d3d4bca5"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Params-Classify@0.015-1",
+      "type": "library",
+      "version": "0.015-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "398ec15cd899fcd8bef3db9ea1748bf631f15f6c32be203e475b67df510a5914"
+        }
+      ],
+      "name": "Params-Classify-0.015.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Params/Params-Classify-0.015.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Params-Classify-0.015.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Params-Classify"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Params-Classify",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Params-Classify"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.015-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "df1658b748c45cd5a70d9fa2370491951c9490e7052f9f021708052d158f1638"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d813da39303b5b17758a4ef8875826c758b3a57b2849a936efd2a493d3d4bca5"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Params-Classify@0.015-1",
+      "type": "library",
+      "version": "0.015-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
